@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "boias": 10,
+  "aquecimento_c": 1.6,
+  "acidificacao_ph": 0.18,
+  "correnteza": 1.3
+}
